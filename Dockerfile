@@ -23,5 +23,4 @@ ENV M365_LISTEN=0.0.0.0:4141 \
     M365_ADMIN_PASSWORD_FILE=/data/admin-password \
     M365_ADMIN_PASSWORD_BOOTSTRAP_FILE=/run/secrets/m365_admin_password \
     M365_FORCE_IPV4=
-VOLUME ["/data"]
 ENTRYPOINT ["/app/m365-copilot2api"]
